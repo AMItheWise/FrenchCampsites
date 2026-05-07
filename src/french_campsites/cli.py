@@ -63,5 +63,5 @@ def _build_parser() -> argparse.ArgumentParser:
         dest="excel_bom",
         help="Write UTF-8 without BOM.",
     )
-    run_parser.set_defaults(excel_bom=False)
+    run_parser.set_defaults(excel_bom=True)
     return parser

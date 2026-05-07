@@ -38,4 +38,5 @@ tiled Overpass queries. To use the PBF path, place the Geofabrik metropolitan Fr
 data/cache/osm/france-latest.osm.pbf
 ```
 
-CSV output is UTF-8 without BOM by default. Add `--excel-bom` for Excel-oriented imports.
+CSV output is UTF-8 with BOM by default so Excel opens French accents correctly when the
+file is double-clicked. Add `--no-excel-bom` for strict UTF-8 without BOM.
