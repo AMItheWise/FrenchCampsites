@@ -1,0 +1,34 @@
+osm:
+  overpass_url: "https://overpass.kumi.systems/api/interpreter"
+  geofabrik_pbf_url: "https://download.geofabrik.de/europe/france-latest.osm.pbf"
+  sample_bbox:
+    south: 48.45
+    west: -2.25
+    north: 49.0
+    east: -1.45
+  full_bbox:
+    south: 41.30
+    west: -5.50
+    north: 51.20
+    east: 9.80
+  tile_size_degrees: 2.0
+
+data_gouv:
+  api_url: "https://www.data.gouv.fr/api/1/datasets/"
+  search_terms:
+    - "campings"
+    - "aires camping car"
+    - "aires de camping-car"
+  sample_max_datasets_per_term: 1
+  sample_max_resources: 2
+  full_max_datasets_per_term: 50
+  supported_formats:
+    - "csv"
+    - "json"
+    - "geojson"
+    - "xlsx"
+
+geocoding:
+  reverse_url: "https://data.geopf.fr/geocodage/reverse"
+  enabled: true
+  timeout_seconds: 20
